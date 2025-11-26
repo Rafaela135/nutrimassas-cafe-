@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Um Presente para Você!</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            color: #c0392b;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        p {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        input[type="text"],
+        input[type="tel"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+        }
+
+        .radio-group label {
+            font-weight: normal;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .reward-button {
+            display: block;
+            width: 100%;
+            background-color: #27ae60;
+            color: #fff;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .reward-button:hover {
+            background-color: #2ecc71;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Você está quase lá! 🎁</h1>
+        <p>Responda rapidinho e seu presente especial será liberado.</p>
+        
+        <form>
+            <div class="form-group">
+                <label for="name">Seu primeiro nome:</label>
+                <input type="text" id="name" name="name" placeholder="Como podemos te chamar?" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Seu melhor WhatsApp:</label>
+                <input type="tel" id="phone" name="phone" placeholder="(XX) XXXXX-XXXX" required>
+            </div>
+
+            <div class="form-group">
+                <label>Nosso cantinho do café já faz parte do seu dia?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="conhece" value="sim"> Sim, adoro!</label>
+                    <label><input type="radio" name="conhece" value="nao"> Ainda não, mas fiquei curioso(a)!</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="memory">O cheirinho de café te lembra de quê ou de quem?</label>
+                <input type="text" id="memory" name="memory" placeholder="Casa de vó, uma viagem, um amigo...">
+            </div>
+            
+            <!-- O BOTÃO MÁGICO QUE LEVA PARA O WHATSAPP -->
+            <a 
+              href="https://wa.me/5546991032150?text=Ol%C3%A1!%20Vi%20a%20promo%C3%A7%C3%A3o%20no%20ponto%20de%20%C3%B4nibus%20e%20quero%20meu%20presente!%20%F0%9F%8E%81" 
+              class="reward-button" 
+              target="_blank"
+            >
+              PEGAR MEU PRESENTE AGORA!
+            </a>
+        </form>
+    </div>
+
+</body>
+</html>
